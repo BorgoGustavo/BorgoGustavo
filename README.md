@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/banner.webp" width="760" alt="Gustavo Borgo" />
+</p>
+
+<p align="center">
   Software developer focused on <b>applied AI and automation</b>. I build AI agents,
   automations and full-stack apps with TypeScript, React/Next.js and Java/Spring Boot,
   and I'm currently developing the internal AI platform at Certacon. I enjoy turning
