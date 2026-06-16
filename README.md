@@ -1,4 +1,3 @@
-<!-- Profile README -->
 <h1 align="center">Gustavo Borgo</h1>
 
 <p align="center">
