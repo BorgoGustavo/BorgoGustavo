@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.webp" width="500" alt="Gustavo Borgo" />
+  <img src="assets/banner.webp" width="380" alt="Gustavo Borgo" />
 </p>
 
 <p align="center">
